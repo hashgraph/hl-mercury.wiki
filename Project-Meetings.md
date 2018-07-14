@@ -1,4 +1,6 @@
 # Meetings
+* [2018-07-14](https://github.com/hashgraph/hyperledger-mercury/wiki/2018-07-14-@-2pm-UTC)
+* [2018-07-07](https://github.com/hashgraph/hyperledger-mercury/wiki/2018-07-07-@-2pm-UTC)
 * [2018-06-30](https://github.com/hashgraph/hyperledger-mercury/wiki/2018-06-30-@-2pm-UTC)
 * [2018-06-23](https://github.com/hashgraph/hyperledger-mercury/wiki/2018-06-23-@-2pm-UTC)
 * [2018-06-16: Alex Demo](https://github.com/hashgraph/hyperledger-mercury/wiki/2018-06-16-@-2pm-UTC)
